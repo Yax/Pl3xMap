@@ -1,9 +1,9 @@
 [versions]
 bukkit="26.3.build.+"
-minecraft="26.4-rc-1"
+minecraft="26.4"
 
 # https://fabricmc.net/develop/
-fabricApi="0.168.1+26.4"
+fabricApi="0.169.2+26.4"
 fabricLoader="0.20.1"
 fabricLoom="1.19.7"
 
