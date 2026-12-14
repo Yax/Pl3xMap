@@ -55,9 +55,8 @@ export class BlockInfoControl extends ControlBox {
                 if (block.block != 0) {
                     blockName = this._blockPalette.get(block.block) ?? blockName;
                 }
-                if (block.biome != 0) {
-                    biomeName = this._pl3xmap.worldManager.currentWorld?.biomePalette.get(block.biome) ?? biomeName;
-                }
+                // 0 is a real biome too: BiomeRegistry starts its indexes at 0
+                biomeName = this._pl3xmap.worldManager.currentWorld?.biomePalette.get(block.biome) ?? biomeName;
 
                 if (block.block != 0) {
                     y = block.yPos + 1;
